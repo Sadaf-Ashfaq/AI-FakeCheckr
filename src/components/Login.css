@@ -1,0 +1,349 @@
+/* Login.css */
+/* Login.css - Updated with increased width */
+.login-container {
+  width: 100%;
+  min-height: calc(100vh - 64px - 140px);
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  background-color: #f8fafc;
+  
+}
+
+.login-wrapper {
+  max-width: 1440px; /* Increased from 1280px */
+  margin: 0 auto;
+  padding: 4rem 2rem; /* Increased side padding */
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 4rem;
+  align-items: center;
+  min-height: 100%;
+}
+
+.login-content {
+  max-width: 500px; /* Increased from 400px */
+  margin: 0 auto;
+  background: white;
+  padding: 3rem;
+  border-radius: 1rem;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* Visual Section - Increased width */
+.login-visual {
+  max-width: 600px; /* New max-width constraint */
+  margin: 0 auto;
+}
+
+/* Rest of your existing login.css styles remain the same */
+
+/* Header Section */
+.login-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.login-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.login-logo-icon {
+  height: 32px;
+  width: 32px;
+  color: #2563eb; /* Consistent primary color */
+}
+
+.login-logo-text {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #111827; /* Consistent dark text color */
+}
+
+.login-title {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #1f2937; /* Consistent dark text color */
+  margin-bottom: 0.5rem;
+}
+
+.login-subtitle {
+  font-size: 1rem;
+  color: #6b7280; /* Consistent gray text color */
+  line-height: 1.5;
+}
+
+/* Form Section */
+.login-form-container {
+  width: 100%;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.form-label {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #374151; /* Consistent text color */
+}
+
+.input-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.input-icon {
+  position: absolute;
+  left: 0.75rem;
+  height: 18px;
+  width: 18px;
+  color: #9ca3af; /* Consistent icon color */
+  z-index: 10;
+}
+
+.form-input {
+  width: 100%;
+  padding: 0.75rem 0.75rem 0.75rem 2.5rem;
+  border: 1px solid #d1d5db;
+  border-radius: 0.5rem;
+  font-size: 1rem;
+  background-color: white;
+  transition: all 0.2s ease;
+  outline: none;
+}
+
+.form-input:focus {
+  border-color: #2563eb; /* Consistent primary color */
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.form-input::placeholder {
+  color: #9ca3af;
+}
+
+.toggle-password {
+  position: absolute;
+  right: 0.75rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #9ca3af;
+  padding: 0.25rem;
+  border-radius: 0.25rem;
+  transition: color 0.2s ease;
+}
+
+.toggle-password:hover {
+  color: #6b7280;
+}
+
+.toggle-icon {
+  height: 18px;
+  width: 18px;
+}
+
+.form-options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 0.5rem;
+}
+
+.remember-me {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.checkbox {
+  width: 16px;
+  height: 16px;
+  border: 1px solid #d1d5db;
+  border-radius: 0.25rem;
+  cursor: pointer;
+}
+
+.checkbox-label {
+  font-size: 0.875rem;
+  color: #374151;
+  cursor: pointer;
+}
+
+.forgot-password {
+  font-size: 0.875rem;
+  color: #2563eb; /* Consistent primary color */
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.forgot-password:hover {
+  color: #1d4ed8; /* Darker primary on hover */
+}
+
+.submit-btn {
+  width: 100%;
+  background-color: #2563eb; /* Consistent primary button color */
+  color: white;
+  border: none;
+  padding: 0.875rem 1.5rem;
+  border-radius: 0.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.submit-btn:hover {
+  background-color: #1d4ed8; /* Darker primary on hover */
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.3);
+}
+
+.button-icon {
+  height: 18px;
+  width: 18px;
+}
+
+.login-footer {
+  text-align: center;
+  margin-top: 2rem;
+  padding-top: 2rem;
+  border-top: 1px solid #e5e7eb;
+}
+
+.signup-prompt {
+  font-size: 0.875rem;
+  color: #6b7280;
+}
+
+.signup-link {
+  color: #2563eb; /* Consistent primary color */
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.signup-link:hover {
+  color: #1d4ed8; /* Darker primary on hover */
+}
+
+/* Visual Section */
+.login-visual {
+  display: none; /* Hidden by default on mobile */
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); /* Consistent gradient */
+  border-radius: 1rem;
+  padding: 3rem;
+  color: white;
+}
+
+.visual-content {
+  text-align: center;
+  max-width: 400px;
+}
+
+.visual-graphic {
+  width: 120px;
+  height: 120px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 2rem;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.visual-icon {
+  width: 60px;
+  height: 60px;
+  color: #60a5fa; /* Consistent highlight color */
+}
+
+.visual-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.visual-description {
+  font-size: 1rem;
+  opacity: 0.9;
+  line-height: 1.6;
+}
+
+/* Responsive Design */
+@media (min-width: 768px) {
+  .login-wrapper {
+    grid-template-columns: 1fr 1fr; /* Two columns on larger screens */
+    gap: 6rem;
+  }
+
+  .login-visual {
+    display: flex; /* Show visual section on desktop */
+  }
+
+  .login-content {
+    margin: 0; /* Remove auto margin on desktop */
+  }
+}
+
+@media (max-width: 768px) {
+  .login-wrapper {
+    padding: 2rem 1rem;
+  }
+
+  .login-content {
+    padding: 2rem;
+  }
+
+  .login-title {
+    font-size: 1.5rem;
+  }
+
+  .login-subtitle {
+    font-size: 0.875rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .login-wrapper {
+    padding: 1rem 0.5rem;
+  }
+
+  .login-content {
+    padding: 1.5rem;
+  }
+
+  .login-title {
+    font-size: 1.25rem;
+  }
+
+  .form-options {
+    flex-direction: column;
+    gap: 1rem;
+    align-items: flex-start;
+  }
+}

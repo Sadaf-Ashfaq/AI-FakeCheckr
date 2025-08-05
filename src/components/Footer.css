@@ -1,0 +1,139 @@
+/* Footer.css */
+.footer-container {
+  width: 100%;
+  background-color: #111827; /* Consistent dark background */
+  color: #9ca3af; /* Consistent light gray text */
+  padding-top: 1rem; /* Add some top padding */
+  padding-bottom: 1rem; /* Add some bottom padding */
+   display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.footer-wrapper {
+  max-width: 1280px; /* Consistent max-width, adjusted by App.css */
+  margin: 0 auto;
+  padding: 1rem 2rem; /* Consistent padding */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  height: 140px; /* Around 2 inches - fixed height for footer */
+}
+
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap; /* Allow items to wrap on smaller screens */
+  margin-bottom: 1rem; /* Space between top and bottom sections */
+}
+
+.footer-brand {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.footer-logo-icon {
+  color: #60a5fa; /* Consistent highlight color */
+  width: 28px;
+  height: 28px;
+}
+
+.footer-logo-text {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: white; /* Ensure logo text is white */
+}
+
+.footer-links {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.footer-link {
+  color: #9ca3af;
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: color 0.2s ease;
+}
+
+.footer-link:hover {
+  color: white;
+}
+
+.footer-social {
+  display: flex;
+  gap: 1rem;
+}
+
+.social-link {
+  color: #9ca3af;
+  transition: color 0.2s ease;
+}
+
+.social-link:hover {
+  color: #60a5fa; /* Consistent highlight color on hover */
+}
+
+.social-icon {
+  width: 18px;
+  height: 18px;
+}
+
+.footer-bottom {
+  margin-top: 0.5rem;
+  text-align: center;
+  font-size: 0.75rem;
+  color: #9ca3af; /* Ensure text color is consistent */
+}
+
+/* Responsive Design for Footer */
+@media (max-width: 768px) {
+  .footer-wrapper {
+    height: auto; /* Allow height to adjust on smaller screens */
+    padding: 1.5rem 1rem; /* Adjust padding */
+  }
+
+  .footer-top {
+    flex-direction: column; /* Stack items vertically */
+    gap: 1.5rem; /* Add space between stacked items */
+    text-align: center;
+  }
+
+  .footer-brand,
+  .footer-links,
+  .footer-social {
+    width: 100%; /* Take full width */
+    justify-content: center; /* Center content */
+  }
+
+  .footer-links {
+    flex-wrap: wrap; /* Allow links to wrap */
+    gap: 1rem; /* Adjust gap for wrapped links */
+  }
+}
+
+@media (max-width: 480px) {
+  .footer-wrapper {
+    padding: 1rem 0.5rem;
+  }
+
+  .footer-logo-text {
+    font-size: 1.1rem;
+  }
+
+  .footer-link {
+    font-size: 0.8rem;
+  }
+
+  .social-icon {
+    width: 16px;
+    height: 16px;
+  }
+
+  .footer-bottom {
+    font-size: 0.65rem;
+  }
+}
+

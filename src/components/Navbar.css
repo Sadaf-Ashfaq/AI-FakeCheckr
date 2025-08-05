@@ -1,0 +1,160 @@
+/* Navbar.css - Updated to match App.css standards */
+.navbar-container {
+  background: white;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  border-bottom: 1px solid #e5e7eb;
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  width: 100%;
+   min-width: 100%; /* Ensure full width */
+  overflow: visible; /* Prevent cutting off */
+}
+
+.navbar-wrapper {
+  width: 100%;
+  max-width: 1600px; /* Updated from 1280px to match App.css */
+  margin: 0 auto;
+  padding: 0 2rem; /* Increased padding */
+   max-width: 95vw; /* Slightly less than full viewport */
+ 
+}
+
+.navbar-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 64px;
+}
+
+/* Logo */
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem; /* Increased gap */
+}
+
+.logo-icon {
+  height: 36px; /* Slightly larger */
+  width: 36px;
+  color: #2563eb;
+}
+
+.logo-text {
+  font-size: 1.6rem; /* Slightly larger */
+  font-weight: 700;
+  color: #111827;
+}
+
+/* Desktop Navigation */
+.desktop-nav {
+  display: flex;
+  align-items: center;
+  gap: 2.5rem; /* Increased gap */
+}
+
+.nav-link {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem; /* Increased gap */
+  color: #374151;
+  text-decoration: none;
+  padding: 0.75rem 1rem; /* Increased padding */
+  border-radius: 0.5rem; /* Larger radius */
+  font-size: 1rem; /* Larger text */
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.nav-link:hover {
+  color: #2563eb;
+  background-color: #f8fafc;
+}
+
+.nav-icon {
+  height: 20px; /* Larger icons */
+  width: 20px;
+}
+
+.login-btn {
+  background-color: #2563eb;
+  color: white;
+  padding: 0.75rem 1.5rem; /* Larger button */
+  font-size: 1rem;
+  white-space: nowrap; /* Prevent text wrapping */
+  margin-left: 1rem;
+}
+
+.login-btn:hover {
+  background-color: #1d4ed8;
+}
+
+/* Mobile Menu */
+.mobile-menu-btn {
+  display: none;
+}
+
+.menu-toggle {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0.75rem;
+}
+
+.menu-icon {
+  height: 28px; /* Larger icon */
+  width: 28px;
+}
+
+.mobile-nav {
+  display: none;
+  border-top: 1px solid #e5e7eb;
+  background-color: #f9fafb;
+  padding: 1rem 0; /* Increased padding */
+}
+
+.mobile-nav-content {
+  padding: 0 2rem; /* Increased padding */
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem; /* Increased gap */
+}
+
+.mobile-nav-link {
+  padding: 1rem; /* Increased padding */
+  font-size: 1rem; /* Larger text */
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .navbar-wrapper {
+    padding: 0 1.5rem; /* Adjusted padding */
+  }
+  
+  .desktop-nav {
+    display: none;
+  }
+  
+  .mobile-menu-btn {
+    display: block;
+  }
+}
+
+@media (min-width: 1536px) {
+  .navbar-wrapper {
+    max-width: 1800px; /* Extra large screens */
+    padding: 0 3rem;
+  }
+}
+@media (max-width: 768px) {
+  .navbar-wrapper {
+    padding: 0 1rem;
+    max-width: 100vw;
+  }
+  
+  .mobile-nav {
+    width: 100vw;
+    position: absolute;
+    left: 0;
+  }
+}

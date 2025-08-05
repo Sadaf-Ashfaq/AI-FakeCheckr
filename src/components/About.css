@@ -1,0 +1,524 @@
+/* About.css */
+.about-container {
+  width: 100%;
+  min-height: calc(100vh - 64px - 140px); /* Ensure it takes full height of its parent (main-content) */
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1; /* Allow it to take available space within main-content */
+}
+
+/* Hero Section */
+.about-hero {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 8rem 1rem 6rem; /* Increased padding */
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 60vh; /* Increased height */
+}
+
+.about-hero-content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.about-hero-title {
+  font-size: 3rem;
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 1.5rem;
+  color: white;
+}
+
+.about-hero-subtitle {
+  font-size: 1.25rem;
+  line-height: 1.6;
+  opacity: 0.9;
+}
+
+/* Mission Section */
+.mission-section {
+  padding: 8rem 1rem; /* Increased padding */
+  background-color: white;
+}
+
+.mission-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 4rem; /* Increased gap */
+  align-items: center;
+}
+
+.mission-text {
+  text-align: center; /* Default to center for mobile */
+}
+
+.mission-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #1f2937;
+  margin-bottom: 1.5rem;
+}
+
+.mission-description {
+  font-size: 1.125rem;
+  color: #4b5563;
+  line-height: 1.6;
+  margin-bottom: 2rem;
+}
+
+.mission-points {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  align-items: center; /* Center points for mobile */
+}
+
+.mission-point {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 1rem;
+  color: #374151;
+  font-weight: 500;
+}
+
+.mission-icon {
+  width: 20px;
+  height: 20px;
+  color: #2563eb; /* Consistent primary color */
+}
+
+.mission-visual {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.mission-graphic {
+  width: 200px;
+  height: 200px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); /* Consistent gradient */
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.mission-graphic-icon {
+  width: 80px;
+  height: 80px;
+  color: white;
+}
+
+/* Values Section */
+.values-section {
+  padding: 8rem 1rem; /* Consistent padding, adjusted by App.css */
+  background-color: #f8fafc; /* Consistent light background */
+}
+
+.values-header {
+  text-align: center;
+  margin-bottom: 4rem;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.values-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #1f2937;
+  margin-bottom: 1rem;
+}
+
+.values-subtitle {
+  font-size: 1.25rem;
+  color: #6b7280;
+  line-height: 1.6;
+}
+
+.values-grid {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); /* Better minimum */
+  gap: 2.5rem; /* Increased gap */
+}
+
+.value-card {
+  background: white;
+  padding: 2rem;
+  border-radius: 1rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.value-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+}
+
+.value-icon {
+  width: 70px;
+  height: 70px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); /* Consistent gradient */
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 1.5rem;
+}
+
+.value-icon .icon {
+  width: 35px;
+  height: 35px;
+  color: white;
+}
+
+.value-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #1f2937;
+  margin-bottom: 0.75rem;
+}
+
+.value-description {
+  font-size: 1rem;
+  color: #4b5563;
+  line-height: 1.5;
+}
+
+/* Story Section */
+.story-section {
+  padding: 8rem 1rem; /* Consistent padding, adjusted by App.css */
+  background-color: white;
+}
+
+.story-content {
+  max-width: 900px; /* Consistent max-width, adjusted by App.css */
+  margin: 0 auto;
+}
+
+.story-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #1f2937;
+  margin-bottom: 3rem;
+  text-align: center;
+}
+
+.story-timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem; /* Increased gap */
+}
+
+.timeline-item {
+  display: flex;
+  gap: 2rem;
+  align-items: flex-start;
+}
+
+.timeline-year {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #2563eb; /* Consistent primary color */
+  min-width: 80px;
+  text-align: right; /* Align year to the right for desktop */
+}
+
+.timeline-content {
+  flex: 1;
+}
+
+.timeline-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #1f2937;
+  margin-bottom: 0.5rem;
+}
+
+.timeline-description {
+  font-size: 1rem;
+  color: #4b5563;
+  line-height: 1.5;
+}
+
+/* Technology Section */
+.technology-section {
+  padding: 6rem 1rem; /* Consistent padding, adjusted by App.css */
+  background-color: #f8fafc; /* Consistent light background */
+}
+
+.technology-content {
+  max-width: 1000px; /* Consistent max-width, adjusted by App.css */
+  margin: 0 auto;
+}
+
+.technology-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #1f2937;
+  margin-bottom: 3rem;
+  text-align: center;
+}
+
+.technology-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); /* Responsive grid */
+  gap: 2rem;
+}
+
+.tech-feature {
+  background: white;
+  padding: 2rem;
+  border-radius: 1rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.tech-feature:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+}
+
+.tech-icon {
+  width: 60px;
+  height: 60px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); /* Consistent gradient */
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 1.5rem;
+}
+
+.tech-icon .icon {
+  width: 30px;
+  height: 30px;
+  color: white;
+}
+
+.tech-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #1f2937;
+  margin-bottom: 0.75rem;
+}
+
+.tech-description {
+  font-size: 1rem;
+  color: #4b5563;
+  line-height: 1.5;
+}
+
+/* Impact Section */
+.impact-section {
+  padding: 6rem 1rem; /* Consistent padding, adjusted by App.css */
+  background-color: white;
+}
+
+.impact-content {
+  max-width: 900px; /* Consistent max-width, adjusted by App.css */
+  margin: 0 auto;
+  text-align: center;
+}
+
+.impact-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #1f2937;
+  margin-bottom: 3rem;
+}
+
+.impact-stats {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 3rem;
+}
+
+.impact-stat {
+  min-width: 120px;
+  background: #f3f4f6;
+  padding: 2rem;
+  border-radius: 1rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+.impact-stat .stat-number { /* Use specific selector to avoid conflict with Home.css */
+  font-size: 2rem;
+  font-weight: 700;
+  color: #2563eb; /* Consistent primary color */
+  margin-bottom: 0.5rem;
+}
+
+.impact-stat .stat-label { /* Use specific selector to avoid conflict with Home.css */
+  font-size: 1rem;
+  color: #4b5563;
+}
+
+/* CTA Section */
+.about-cta {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); /* Consistent gradient */
+  padding: 4rem 1rem; /* Consistent padding, adjusted by App.css */
+  text-align: center;
+  color: white;
+}
+
+.about-cta-content {
+  max-width: 600px; /* Consistent max-width, adjusted by App.css */
+  margin: 0 auto;
+}
+
+.about-cta-title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.about-cta-subtitle {
+  font-size: 1.125rem;
+  margin-bottom: 2rem;
+  opacity: 0.9;
+}
+
+.about-cta-button {
+  background-color: white;
+  color: #667eea; /* Consistent primary color */
+  font-weight: 700;
+  padding: 0.75rem 2rem;
+  border: none;
+  border-radius: 9999px; /* Pill shape */
+  cursor: pointer;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.about-cta-button:hover {
+  background-color: #5a67d8; /* Darker blue on hover */
+  color: white;
+}
+
+/* Responsive Design */
+@media (min-width: 768px) {
+  .mission-content {
+    grid-template-columns: 1fr 1fr; /* Two columns on larger screens */
+    text-align: left;
+  }
+
+  .mission-text {
+    text-align: left;
+  }
+
+  .mission-points {
+    align-items: flex-start; /* Align points to left on desktop */
+  }
+
+  .story-timeline {
+    flex-direction: row; /* Horizontal timeline on desktop */
+    justify-content: space-between;
+  }
+
+  .timeline-item {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    flex: 1; /* Distribute space evenly */
+  }
+
+  .timeline-year {
+    min-width: auto;
+    margin-bottom: 1rem;
+    text-align: center; /* Center year for horizontal timeline */
+  }
+
+  .timeline-content {
+    flex: none;
+  }
+
+  .impact-stats {
+    justify-content: space-between; /* Distribute stats evenly */
+  }
+}
+
+@media (max-width: 768px) {
+  .about-hero-title,
+  .mission-title,
+  .values-title,
+  .story-title,
+  .technology-title,
+  .impact-title,
+  .about-cta-title {
+    font-size: 2rem; /* Adjust title sizes */
+  }
+
+  .about-hero-subtitle,
+  .mission-description,
+  .values-subtitle {
+    font-size: 1.125rem; /* Adjust subtitle/description sizes */
+  }
+
+  .values-grid,
+  .technology-grid,
+  .impact-stats {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); /* Adjust grid columns */
+  }
+
+  .impact-stats {
+    gap: 2rem; /* Reduce gap on smaller screens */
+  }
+}
+
+@media (max-width: 480px) {
+  .about-hero-title,
+  .mission-title,
+  .values-title,
+  .story-title,
+  .technology-title,
+  .impact-title,
+  .about-cta-title {
+    font-size: 1.75rem;
+  }
+
+  .about-hero-subtitle,
+  .mission-description,
+  .values-subtitle {
+    font-size: 1rem;
+  }
+
+  .mission-points {
+    align-items: flex-start; /* Keep points aligned left on very small screens */
+    padding-left: 1rem; /* Add some padding */
+    padding-right: 1rem;
+  }
+
+  .values-grid,
+  .technology-grid,
+  .impact-stats {
+    grid-template-columns: 1fr; /* Stack cards/stats on very small screens */
+  }
+
+  .impact-stat {
+    min-width: unset; /* Remove min-width */
+    width: 100%; /* Take full width */
+  }
+
+  .timeline-item {
+    flex-direction: column;
+    align-items: flex-start; /* Align timeline items to left */
+    text-align: left;
+  }
+
+  .timeline-year {
+    text-align: left; /* Align year to left */
+    margin-bottom: 0.5rem;
+  }
+}

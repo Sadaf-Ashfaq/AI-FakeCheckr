@@ -1,0 +1,223 @@
+/* App.css - Updated with Scan Page Support */
+/* Global styles */
+html, body, #root, .App {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  box-sizing: border-box;
+}
+
+.App {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background-color: #f9fafb;
+  width: 100vw;
+  overflow-x: hidden;
+}
+
+.main-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  padding-top: 0.5rem;
+}
+
+/* Page wrappers - now includes scan-wrapper */
+.page-content-wrapper,
+.navbar-wrapper,
+.footer-wrapper,
+.hero-content,
+.features-grid,
+.stats-container,
+.steps-container,
+.cta-content,
+.mission-content,
+.values-grid,
+.story-content,
+.technology-content,
+.impact-content,
+.login-wrapper,
+.register-wrapper,
+.scan-wrapper { /* Added scan-wrapper */
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+/* Section padding - added scan-section */
+.hero-section,
+.features-section,
+.stats-section,
+.how-it-works-section,
+.cta-section,
+.about-hero,
+.mission-section,
+.values-section,
+.story-section,
+.technology-section,
+.impact-section,
+.about-cta,
+.scan-section { /* Added scan-section */
+  width: 100%;
+  padding: 6rem 0;
+  position: relative;
+}
+
+/* Auth-specific spacing */
+.login-wrapper, 
+.register-wrapper,
+.scan-wrapper { /* Added scan-wrapper */
+  padding-top: 1rem;
+  margin-top: 0;
+}
+
+/* Scan page specific adjustments */
+.scan-container {
+  min-height: calc(100vh - 64px - 140px);
+  background-color: #f8fafc;
+}
+
+/* Responsive adjustments */
+@media (min-width: 1536px) {
+  .page-content-wrapper,
+  .navbar-wrapper,
+  .footer-wrapper,
+  .hero-content,
+  .features-grid,
+  .stats-container,
+  .steps-container,
+  .cta-content,
+  .mission-content,
+  .values-grid,
+  .story-content,
+  .technology-content,
+  .impact-content,
+  .login-wrapper,
+  .register-wrapper,
+  .scan-wrapper {
+    max-width: 1600px;
+    padding: 0 3rem;
+  }
+}
+
+@media (max-width: 1024px) {
+  .hero-section,
+  .features-section,
+  .stats-section,
+  .how-it-works-section,
+  .cta-section,
+  .about-hero,
+  .mission-section,
+  .values-section,
+  .story-section,
+  .technology-section,
+  .impact-section,
+  .about-cta,
+  .scan-section {
+    padding: 4rem 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .page-content-wrapper,
+  .navbar-wrapper,
+  .footer-wrapper,
+  .hero-content,
+  .features-grid,
+  .stats-container,
+  .steps-container,
+  .cta-content,
+  .mission-content,
+  .values-grid,
+  .story-content,
+  .technology-content,
+  .impact-content,
+  .login-wrapper,
+  .register-wrapper,
+  .scan-wrapper {
+    padding: 0 1.5rem;
+  }
+  
+  .hero-section,
+  .features-section,
+  .stats-section,
+  .how-it-works-section,
+  .cta-section,
+  .about-hero,
+  .mission-section,
+  .values-section,
+  .story-section,
+  .technology-section,
+  .impact-section,
+  .about-cta,
+  .scan-section {
+    padding: 3rem 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .page-content-wrapper,
+  .navbar-wrapper,
+  .footer-wrapper,
+  .hero-content,
+  .features-grid,
+  .stats-container,
+  .steps-container,
+  .cta-content,
+  .mission-content,
+  .values-grid,
+  .story-content,
+  .technology-content,
+  .impact-content,
+  .login-wrapper,
+  .register-wrapper,
+  .scan-wrapper {
+    padding: 0 1rem;
+  }
+  
+  /* Mobile-specific auth spacing */
+  .login-wrapper,
+  .register-wrapper,
+  .scan-wrapper {
+    padding-top: 0.5rem;
+  }
+}
+
+/* Component styles - unchanged */
+.primary-button,
+.secondary-button,
+.cta-button,
+.about-cta-button,
+.submit-btn {
+  transition: all 0.3s ease;
+}
+
+.form-input {
+  transition: all 0.2s ease;
+}
+
+.nav-icon,
+.button-icon,
+.icon,
+.social-icon,
+.login-logo-icon,
+.register-logo-icon,
+.input-icon,
+.toggle-icon {
+  flex-shrink: 0;
+}
+.how-it-works-section {
+  scroll-margin-top: 100px; /* To prevent overlapping with fixed nav */
+}
+
+input,
+textarea {
+  color: #000 !important;  /* black text */
+  background-color: #fff;  /* white background (optional) */
+}
